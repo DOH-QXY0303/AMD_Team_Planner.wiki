@@ -1,4 +1,4 @@
-_Admin walk-through and quick start for the WAPHL AMD Team Planner. Last updated: Nov 17, 2026._
+_Admin walk-through and quick start for the WAPHL AMD Team Planner. Last updated: Nov 20, 2026._
 
 ## Quick start (about 10 minutes)
 
@@ -30,7 +30,7 @@ It saves your changes within about a second and picks up colleagues' changes eve
 
 **Browser:** use Microsoft Edge or Google Chrome. Each browser asks once per session for permission to edit files in the folder; click Allow or Edit files.
 
-**Roles:** an **Administrator** can do everything. A **User** can tick tasks complete, add notes and update progress on their own validation tasks. A project's named lead can also edit that project's Gantt chart (see [Who can do what](#who-can-do-what)).
+**Roles:** an **Administrator** can do everything. A **User** can schedule and move tasks on the calendar, tick tasks complete, add notes and update progress on their own validation tasks. A project's named lead can also edit that project's Gantt chart (see [Who can do what](#who-can-do-what)).
 
 ## First-time setup
 
@@ -74,7 +74,7 @@ Open **Weekly calendar → Staff** (the dialog is titled **Staff & access**).
 
 ## Weekly calendar
 
-The calendar shows one row per person with an AM and a PM slot per day. Admins build the week here; users tick off their half-days.
+The calendar shows one row per person with an AM and a PM slot per day. Admins build the week here. Everyone can schedule and move tasks and tick off their half-days.
 
 **Layout, left to right:** names, then **Weekly tasks** (things someone covers all week), then one column per day. The **Daily joint tasks** row sits under the dates. Use ◀ **This week** ▶ or the date box to move between weeks, and **Weekends** to show Saturday and Sunday.
 
@@ -85,6 +85,7 @@ The calendar shows one row per person with an AM and a PM slot per day. Admins b
 | Add a task to a half-day | Hover the slot, click **+**, then pick an existing task or type a new one. Tick several people to make it a joint task (👥). |
 | Schedule a waiting task | Open the **To-schedule panel** and drag the task onto a person's half-day. Longer tasks fill the following half-days, skipping weekends and time out of office. |
 | Move or reassign | Drag the task to another half-day or another person's row. |
+| Unschedule a half-day | Drag it back onto the **To-schedule panel**. Completed half-days and validation half-days can't be moved there. |
 | Change details | Click the task: change date, half-day or people, **Remove from calendar**, or **Edit task**. |
 | Mark a half-day done | Tick the box on the task. A task is complete when all its half-days are. |
 | Weekly task (e.g. room PM) | Click **+ add** in the person's Weekly tasks cell. **⧉ last week** copies last week's weekly tasks forward. |
@@ -93,6 +94,10 @@ The calendar shows one row per person with an AM and a PM slot per day. Admins b
 | Out of office | Click **✈ Out of office** (or ✈ on a person's row) for a date range. Double-click an empty half-day to mark just that slot. |
 | Colour by project | **Projects** adds colour categories; the dropdown filters the calendar by one. |
 | Share the week | **Export week** downloads a CSV of the week, including weekly tasks, joint tasks and absences. |
+
+**Flex days (4-day weeks, 9/80 schedules).** Click **✈ Out of office**, choose **Repeats**, tick the weekday(s), and pick **Every week** or **Every 2 weeks**, with an optional end date and AM/PM only if needed. The person's calendar shows “Out · Flex day ↻” on those days, ↻ plus the day appears next to their name, and longer tasks skip those days. If they swap a flex day, double-click that half-day to keep them in on just that date; to stop a pattern, click × next to it in the Out of office dialog.
+
+**Priority at a glance.** Each task shows ▲ High, ◆ Medium or ▼ Low. Tasks in a half-day, and the To-schedule panel, list highest priority first, then soonest due. To unschedule an unfinished half-day, anyone can drag it back onto the To-schedule panel; joint tasks ask first, and completed or validation half-days stay put. Each person's row is tinted in their colour, set under **Staff**.
 
 **Holidays mark everyone out.** Their slots show red hatching and long tasks skip them. Tasks already on that day stay put, so check the day after adding a holiday.
 
@@ -143,7 +148,7 @@ Each validation gets a Gantt chart built from the lab template, and its dated, a
 
 **Other tools:** **Export to Excel** (the template's layout, one column per day), **Save as default template** (admins; turns this project's tasks and lengths into the starting point for new projects), **Mark complete**, and **Delete**.
 
-**Delegation:** the named **Project lead** can edit that project's chart even with a User role. Moving half-days on the calendar itself stays admin-only.
+**Delegation:** the named **Project lead** can edit that project's chart even with a User role. Anyone can move a project's half-days on the calendar, and the chart follows.
 
 ## Summary tab and exports
 
@@ -209,14 +214,14 @@ Administrators can do everything. A project lead is a User who can also edit the
 
 | Action | Administrator | Project lead (User role) | User |
 | --- | --- | --- | --- |
-| View the calendar, Task list and Validations | Yes | Yes | Yes |
+| View the calendar, Task list and Validations; schedule and move tasks (To-schedule panel included) | Yes | Yes | Yes |
 | Tick half-days and tasks complete | Yes | Yes | Yes |
 | Add notes to tasks | Yes | Yes | Yes |
 | Update progress on validation tasks | All projects | Their project, plus tasks assigned to them | Tasks assigned to them |
 | Edit a Gantt chart (dates, assignees, phases, auto-fill) | All projects | Their project | No |
 | Export a project to Excel | Yes | Yes | Yes |
 | Undo and Redo their own changes | Yes | Yes | Yes |
-| Add, move or remove tasks on the calendar | Yes | No | No |
+| Create tasks on the calendar or remove them | Yes | No | No |
 | Weekly tasks, joint tasks, holidays, out of office | Yes | No | No |
 | Create and edit tasks and recurring tasks | Yes | No | No |
 | Create, complete or delete validation projects; save the template | Yes | No | No |
@@ -236,7 +241,7 @@ Administrators can do everything. A project lead is a User who can also edit the
 | A name shows **⚠ Damaged** or can't log in | The record was edited outside the planner. Fix the name in Staff and click **Reset PIN**. |
 | “No administrator was found” at login | An admin record was deleted. Restore the latest good backup (see [Undo, backups and archives](#undo-backups-and-archives)). |
 | A user can't see the Summary tab | Expected: it's admin-only. Change their role in Staff if they need it. |
-| A project lead can't move half-days on the calendar | Expected: they change dates on the Gantt chart, which updates the calendar. |
+| A user can't create or delete a task | Expected: users can schedule and move tasks, but only admins create, edit or delete them. |
 | Recurring tasks didn't appear this week | Click **↻ Add N recurring tasks to this week** in the calendar's To-schedule panel. |
 | Deleted something by mistake | Click **↶ Undo** if it was your change; otherwise restore a backup. |
 | The planner feels slow after years of use | Run **⋯ → Archive old records now…**. |
